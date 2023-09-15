@@ -6,5 +6,8 @@ A **_carpet_** is a [_textile_](https://en.wikipedia.org/wiki/Textile "textile")
 | ------ | --- |
 | Black  | 100 |
 
+|![](https://github.com/luc1oz/sys-l1/blob/80f17337471bd6934b37a1564d72cdcb43359f03/img/Pazyryk_carpet.jpg)|
+|---|
+|Carpet image|
 
 ![](../../code/img/Pazyryk_carpet.jpg)
