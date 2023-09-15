@@ -1,5 +1,5 @@
 ## First page!
 
-* 1
+* [Carpet](Carpet)
 * 2
 * 3
